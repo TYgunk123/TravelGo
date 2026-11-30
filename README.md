@@ -65,7 +65,7 @@
 4. 選擇 `main` 分支及 `/(root)` 資料夾，然後按 **Save**。
 5. 等待部署完成後，從 Pages 設定頁取得網站網址。
 
-儲存庫首頁：[github.com/Samjk4/TravelGo](https://github.com/Samjk4/TravelGo)
+儲存庫首頁：[github.com/TYgunk123/TravelGo](https://github.com/TYgunk123/TravelGo)
 
 ## 評論功能注意事項
 
